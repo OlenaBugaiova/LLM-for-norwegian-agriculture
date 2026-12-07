@@ -1,3 +1,10 @@
+# YourBench temporary inputs, outputs and logs
+code/yourbench/data/processed/
+code/yourbench/data/saved/
+code/yourbench/data/raw/
+code/yourbench/logs/
+code/yourbench/questions_and_answers.jsonl
+
 # MacOS
 .DS_Store
 
