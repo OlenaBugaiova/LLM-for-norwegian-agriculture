@@ -1,4 +1,3 @@
-from typing import Literal
 import re
 
 from pydantic import Field, BaseModel, field_validator
@@ -10,7 +9,7 @@ NO_URL_PATTERN = r'^(?i).*(https?://|www\.)'
 
 class DataFormat(BaseModel):
     
-    question: str = Field(description="Et spesifikt spørsmål om landbruk som en bonde ville stilt")
+    question: str = Field(description="Et spørsmål om landbruk som en bonde ville stilt")
     answer: str = Field(description="Et fullstendig og nøyaktig svar")
     citations: list[str] = Field(description="Kildesitater fra dokumentet")
 
